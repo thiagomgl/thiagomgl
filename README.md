@@ -1,30 +1,22 @@
-# Hey there! 👋
+Hi, I'm Thiago 👋
 
-Welcome to my GitHub profile! I'm **thiagomgl**, a developer passionate about building awesome projects and contributing to open source.
+I'm a professional transitioning from Law to Technology, with a strong focus on Python development and data analysis.
 
-## 🚀 About Me
+My background in Law — including experience at the Procuradoria Geral do Município de São Paulo — gave me solid analytical thinking, problem-solving skills, and attention to detail. Today, I apply these strengths to build efficient and scalable solutions through code.
 
-I'm interested in software development and constantly learning new technologies and best practices.
+🚀 Currently focused on:
+- Python development
+- Process automation
+- Data manipulation and analysis
+- Strengthening programming logic and problem-solving
 
-## 💻 Tech Stack
+📚 Always learning:
+- Data structures and algorithms
+- Backend development
+- Real-world project building
 
-- Languages & Frameworks (Add your favorites here)
-- Tools & Platforms (Add your tools here)
+💡 What drives me:
+Using technology to simplify complex problems and create practical solutions.
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thiagomgl&show_icons=true&theme=dark)
-
-## 🤝 Let's Connect
-
-- 📧 Feel free to reach out via email or GitHub
-- 💼 Check out my projects below
-- 🌐 Visit my website (if you have one)
-
-## 📚 Featured Projects
-
-(Update with your best projects)
-
----
-
-✨ Thanks for visiting! Feel free to explore my repositories and don't hesitate to reach out!
+📫 Let's connect:
+- LinkedIn: www.linkedin.com/in/thiago-magalhães-andrade
